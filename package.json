@@ -1,0 +1,38 @@
+{
+  "name": "grok-commit",
+  "version": "0.1.0",
+  "description": "Conventional commit messages, diff reviews, and explanations with the xAI Grok API.",
+  "type": "module",
+  "bin": {
+    "grok-commit": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    ".env.example"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test --test-reporter spec test/*.test.ts"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "conventional-commits",
+    "grok",
+    "xai",
+    "cli",
+    "code-review"
+  ],
+  "author": "yakewv",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "typescript": "^5.9.3"
+  }
+}
